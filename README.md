@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Trisha Hingu
 
-### 🤖 AI & Full-Stack Developer | 🎨 UI/UX Designer | 🚀 Innovation Enthusiast | 🧑‍💻 tech enthusiastic
+### 🤖 AI & Full-Stack Developer | 🎨 UI/UX Designer | 🚀 Innovation Enthusiast | 🧑‍💻 web development 
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=22&duration=3000&pause=1000&color=C6FF4D&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Designing+Creative+Experiences;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Innovation" alt="Typing SVG" />
