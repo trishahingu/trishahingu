@@ -14,7 +14,7 @@
 
 ## ✨ About Me
 
-I'm a passionate **AI & Full-Stack Developer** and **UI/UX Designer** pursuing B.Sc. Information Technology at Vanita Vishram Women's University.
+I'm a passionate **AI & Full-Stack Developer** and **UI/UX Designer** pursuing B.Sc. Information Technology at Vanita Vishram Women's University. 
 
 I love transforming ideas into intelligent applications and creative digital experiences by combining AI, software engineering and user-centered design.
 
