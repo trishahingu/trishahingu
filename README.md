@@ -1,4 +1,4 @@
-![header](assets/main.svg)
+![header](assets/gemini.svg.svg)
 
 
 <details open>
