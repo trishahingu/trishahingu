@@ -1,4 +1,5 @@
-<!-- Optional: add your own custom header banner at assets/main.svg inside your trishahingu repo -->
+![header](assets/main.svg)
+
 
 <details open>
 
