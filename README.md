@@ -157,7 +157,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
 
 <div align="center">
 
-## 🤝 Connect With Me
+## 🤝 Connect With Me  
 
 *I'm always open to collaborating on interesting projects, discussing AI and UI/UX innovations,<br>building clean web and vision prototypes, and learning through hackathons and community work.*
 </div>
