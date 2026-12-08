@@ -1,6 +1,5 @@
 ![header](assets/gemini-svg.svg)
 
-
 <details open>
 
 <summary><b>About Me</b></summary>
