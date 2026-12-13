@@ -9,7 +9,7 @@
 
 <h1>Hey, I'm Trisha Hingu 👋</h1>
 
-*AI & Full-Stack Developer · UI/UX Designer · Innovation Enthusiast from India* 
+*AI & Full-Stack Developer · UI/UX Designer · Innovation Enthusiast from India*  
 
 <img src="https://komarev.com/ghpvc/?username=trishahingu&color=C6FF4D&style=flat-square&label=Profile+Views" alt="Profile views"/> <img src="https://img.shields.io/github/followers/trishahingu?style=flat-square&logo=github&label=Followers" alt="Followers"/> <img src="https://img.shields.io/github/stars/trishahingu?affiliations=OWNER&style=flat-square&logo=github&label=Stars" alt="Stars"/>
 
