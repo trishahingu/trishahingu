@@ -17,7 +17,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
 
 [![My Skills](https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,bootstrap,tailwind,php,laravel,nodejs,fastapi,mysql,mongodb,postgres,git,github,vscode,figma&perline=7)](https://skillicons.dev)
 
-## Connect with Me
+## Connect with Me 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-C6FF4D?style=flat-square&logo=googlechrome&logoColor=black)](https://eightfold-cinema-portfolio.lovable.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/trishahingu)
