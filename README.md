@@ -144,7 +144,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
   <a href="https://github.com/trishahingu">
     <img src="https://streak-stats.demolab.com/?user=trishahingu&hide_border=true&background=0D1117&ring=C6FF4D&fire=C6FF4D&currStreakNum=C6FF4D&currStreakLabel=C6FF4D&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak" width="97%" />
   </a>
-</p>
+</p> 
 
 <p align="center">
   <a href="https://github.com/trishahingu">
