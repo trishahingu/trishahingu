@@ -13,7 +13,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=trishahingu&color=C6FF4D&style=flat-square&label=Profile+Views" alt="Profile views"/> <img src="https://img.shields.io/github/followers/trishahingu?style=flat-square&logo=github&label=Followers" alt="Followers"/> <img src="https://img.shields.io/github/stars/trishahingu?affiliations=OWNER&style=flat-square&logo=github&label=Stars" alt="Stars"/> 
 
-My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Design**, with strong interest in **hackathons, collaborative builds, clean interfaces, and practical AI applications**. Pursuing B.Sc. Information Technology at **Vanita Vishram Women's University**, combining software engineering with user-centered design from prototype to deployment.
+My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Design**, with strong interest in **hackathons, collaborative builds, clean interfaces, and practical AI applications**. Pursuing B.Sc. Information Technology at **Vanita Vishram Women's University**, combining software engineering with user-centered design from prototype to deployment. 
 
 [![My Skills](https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css,react,bootstrap,tailwind,php,laravel,nodejs,fastapi,mysql,mongodb,postgres,git,github,vscode,figma&perline=7)](https://skillicons.dev)
 
