@@ -33,7 +33,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
     <td width="25%" valign="top">
       <h3>✨ Unified Mentor</h3>
       <p>UI/UX Design Intern — prototypes, design docs & deliverables</p>
-    </td>
+    </td> 
     <td width="25%" valign="top">
       <h3>✨ Tupple Apps</h3>
       <p>UI/UX Design Intern — user-centered interface design</p>
