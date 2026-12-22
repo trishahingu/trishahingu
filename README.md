@@ -29,7 +29,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
 <summary><b>Experience & Highlights</b></summary>
 
 <table width="100%">
-  <tr>
+  <tr> 
     <td width="25%" valign="top">
       <h3>✨ Unified Mentor</h3>
       <p>UI/UX Design Intern — prototypes, design docs & deliverables</p>
