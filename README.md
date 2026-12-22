@@ -5,7 +5,7 @@
  
 <summary><b>About Me</b></summary>
 
-<br>
+<br> 
 
 <h1>Hey, I'm Trisha Hingu 👋</h1>
  
