@@ -23,7 +23,7 @@ My work focuses on **AI & Full-Stack Development, Computer Vision, and UI/UX Des
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/trishahingu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/trisha-hingu-630252341/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:trishahingu2406@gmail.com)
-
+ 
 <br>
 <details>
 <summary><b>Experience & Highlights</b></summary>
