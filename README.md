@@ -4,7 +4,7 @@
 <details open>  
  
 <summary><b>About Me</b></summary>
-
+ 
 <br> 
 
 <h1>Hey, I'm Trisha Hingu 👋</h1>
